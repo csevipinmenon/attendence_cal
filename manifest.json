@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Attendance Percentage Calculator",
+  "version": "1.0",
+  "description": "Calculates attendance percentage from your portal.",
+  "permissions": ["scripting", "activeTab"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://agclms.in/DashBoardStudent/AttendanceReport?SAId=10800&SId=202300101"
+      ],
+      "js": ["content.js"]
+    }
+  ]
+}
